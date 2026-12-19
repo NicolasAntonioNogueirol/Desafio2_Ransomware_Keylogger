@@ -146,9 +146,8 @@ Conforme as notas, as medidas que mais se aplicam aos comportamentos observados 
 
 ## 8. O que não está neste repositório
 
-- **Código-fonte dos scripts.** Optei por não publicar os código do ransomware nem do keylogger, mesmo sendo exercício de estudo, porque são programas de malware funcionais. O que documento aqui é o comportamento observado e o raciocínio por trás de cada etapa.
-- **Capturas de tela com código.** Pelo mesmo motivo, as imagens que mostram código-fonte ficaram de fora, inclusive as do material do curso.
-- **Capturas dos passos de ocultação e envio.** As imagens de saída do log do keylogger, do comando de renomeação para `.pyw` e da instalação da biblioteca de envio de e-mail também ficaram de fora. Elas mostram as etapas de ocultação e exfiltração, e o texto descreve essas etapas no nível que basta para o entendimento.
+- **Código-fonte dos scripts.** Optei por não publicar os código do ransomware nem do keylogger aqui no Readm.me, mesmo sendo exercício de estudo, porque são programas de malware funcionais. O que documento aqui é o comportamento observado e o raciocínio por trás de cada etapa.
+**Ao invés disso, publiquei uma pasta separada na qual tirei prints de todos os trechos dos códigos que fiz para demonstrar a minha prática.**
 
 ## 9. Reflexão
 
