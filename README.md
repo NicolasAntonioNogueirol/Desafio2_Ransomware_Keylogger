@@ -146,7 +146,8 @@ Conforme as notas, as medidas que mais se aplicam aos comportamentos observados 
 
 ## 8. O que não está neste repositório
 
-- **Código-fonte dos scripts.** Optei por não publicar os código do ransomware nem do keylogger aqui no Readm.me, mesmo sendo exercício de estudo, porque são programas de malware funcionais. O que documento aqui é o comportamento observado e o raciocínio por trás de cada etapa.
+- **Código-fonte dos scripts.** Optei por não publicar os código do ransomware nem do keylogger aqui no Read.me, mesmo sendo exercício de estudo, porque são programas de malware funcionais. O que documento aqui é o comportamento observado e o raciocínio por trás de cada etapa.
+
 **Ao invés disso, publiquei uma pasta separada na qual tirei prints de todos os trechos dos códigos que fiz para demonstrar a minha prática.**
 
 ## 9. Reflexão
